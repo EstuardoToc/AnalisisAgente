@@ -576,3 +576,134 @@ body {
 .status-inactive {
   background: var(--gray);
 }
+
+/* Intelligence Panel Styles */
+.intelligence-panel {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+  border-left: 5px solid var(--primary);
+}
+
+.intelligence-panel h3 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.intelligence-panel h4 {
+  color: var(--dark);
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+/* Alertas */
+.alerts-section {
+  margin-bottom: 2rem;
+}
+
+.alert {
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  border-left: 4px solid;
+}
+
+.alert-warning {
+  background: rgba(248, 150, 30, 0.1);
+  border-left-color: var(--warning);
+}
+
+.alert-danger {
+  background: rgba(247, 37, 133, 0.1);
+  border-left-color: var(--danger);
+}
+
+.alert-details {
+  margin: 0.5rem 0;
+  padding-left: 1rem;
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+.alert-action {
+  font-weight: 600;
+  color: var(--dark);
+  margin-top: 0.5rem;
+}
+
+/* Insights */
+.insights-section {
+  margin-bottom: 2rem;
+}
+
+.insight {
+  padding: 1.2rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  background: var(--gray-light);
+  border-left: 4px solid var(--info);
+}
+
+.insight-success {
+  border-left-color: var(--success);
+  background: rgba(76, 201, 240, 0.1);
+}
+
+.insight-analysis {
+  border-left-color: var(--secondary);
+  background: rgba(114, 9, 183, 0.1);
+}
+
+.insight-message {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.insight-recommendation {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+/* Summary Stats */
+.agent-summary {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.summary-stats {
+  display: flex;
+  justify-content: space-around;
+  text-align: center;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.stat-number {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.no-insights {
+  text-align: center;
+  color: var(--gray);
+  padding: 2rem;
+  background: var(--gray-light);
+  border-radius: 10px;
+}

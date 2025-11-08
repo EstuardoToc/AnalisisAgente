@@ -3,6 +3,7 @@ import { useAuth } from '../context/AuthContext';
 import ProductList from '../components/ProductList';
 import ProductForm from '../components/ProductForm';
 import SearchBar from '../components/SearchBar';
+import IntelligencePanel from '../components/IntelligencePanel';
 
 const ProductsPage = () => {
   const { user, logout } = useAuth();
@@ -184,6 +185,19 @@ const ProductsPage = () => {
                 + Nuevo Producto
               </button>
             </div>
+
+  {/* 🆕 AGENTE DE IA - Panel de Inteligencia */}
+  <IntelligencePanel products={products} />
+
+  <ProductList
+    products={filteredProducts}
+    onEdit={handleEditProduct}
+    onDelete={handleDeleteProduct}
+    loading={loading}
+  />
+
+
+
 
             <ProductList
               products={filteredProducts}
